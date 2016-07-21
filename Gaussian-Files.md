@@ -1,8 +1,16 @@
-## Gaussian input file
+## Gaussian input file .com or .gjf
 
-To calculate the charge transfer integral you will need the minimized atomic orbital coefficients from wave function calculations. If using Gaussian you can tell the program to output this information using the following keywords:
+To calculate the charge transfer integral between two molecules you will need the minimized atomic orbital coefficients calculated from quantum chemical calculations. If using Gaussian you can tell the program to output this information using the following keywords:
 
     nosymm punch=mo iop(3/33=1)
+
+Three separate calculations are needed to calculate the charge transfer integral of a dimer system each of them should contain the keywords shown above. 
+
+ * Calculation of dimer system consisting of monomer 1 and monomer 2
+ * Calculation of monomer 1
+ * Calculation of monomer 2
+
+Both monomer 1 and 2 calculations should remain in the same positions as they appear in the dimer calculation.  
 
 After the run you should have generated the correct output files. 
 
