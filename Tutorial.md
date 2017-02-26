@@ -15,7 +15,7 @@ On top of the pun files at you also need the log files which have been labeled a
  * MonomerB 0_2.log
  * Dimer_AB 0_pair.log
 
-To Calculate the transfer integral from the QC_Tools:
+To Calculate the transfer integral from the QC_Tools, if the .log and .pun files are located in the same folder you only have to give the path of the .pun files and the .log files will automatically be found:
 
     ./run -p_1 GAUSSIANFILES/0/ref.pun -p_2 GAUSSIANFILES/0/0_2.pun -p_P GAUSSIANFILES/0/0_pair.pun 
 
