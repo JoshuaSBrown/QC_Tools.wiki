@@ -17,7 +17,7 @@ On top of the pun files at you also need the log files which have been labeled a
 
 To Calculate the transfer integral from the QC_Tools, if the .log and .pun files are located in the same folder you only have to give the path of the .pun files and the .log files will automatically be found:
 
-    ./run -p_1 GAUSSIANFILES/0/ref.pun -p_2 GAUSSIANFILES/0/0_2.pun -p_P GAUSSIANFILES/0/0_pair.pun 
+    ./calc_J -p_1 GAUSSIANFILES/0/ref.pun -p_2 GAUSSIANFILES/0/0_2.pun -p_P GAUSSIANFILES/0/0_pair.pun 
 
 A value should be output of:
 
@@ -27,11 +27,11 @@ This is the charge transfer integral.
 
 If the log file for your dimer is in a separate folder from the .pun file you can specify this explicity:
 
-    ./run -p_1 GAUSSIANFILES/0/ref.pun -p_2 GAUSSIANFILES/0/0_2.pun -p_P GAUSSIANFILES/0/0_pair.pun -l_P GAUSSIANFILES/0/0_pair.log
+    ./calc_J -p_1 GAUSSIANFILES/0/ref.pun -p_2 GAUSSIANFILES/0/0_2.pun -p_P GAUSSIANFILES/0/0_pair.pun -l_P GAUSSIANFILES/0/0_pair.log
 
 To run with an arbitrary set of files simply change the respective paths.
 
-    ./run -p_1 PATH_MonA/MonA.pun -p_2 PATH_MonB/MonB.pun -p_P PATH_DimAB/DimerAB.pun -l_P PATH_DimABLog/DimerAB.log
+    ./calc_J -p_1 PATH_MonA/MonA.pun -p_2 PATH_MonB/MonB.pun -p_P PATH_DimAB/DimerAB.pun -l_P PATH_DimABLog/DimerAB.log
 
 ## WARNING
 
@@ -43,7 +43,7 @@ In the image shown all the atoms in the first molecule are 1-6 and the atoms in 
 
 When you run the transfer calculation you must also pay attention to these details.
 
-     ./run -p_1 GAUSSIANFILES/0/ref.pun -p_2 GAUSSIANFILES/0/0_2.pun -p_P GAUSSIANFILES/0/0_pair.pun -l_P GAUSSIANFILES/0/0_pair.log
+     ./calc_J -p_1 GAUSSIANFILES/0/ref.pun -p_2 GAUSSIANFILES/0/0_2.pun -p_P GAUSSIANFILES/0/0_pair.pun -l_P GAUSSIANFILES/0/0_pair.log
 
    * -p_1 must be associated with the first set of atoms
    * -p_2 must be associated with the second set of atoms
