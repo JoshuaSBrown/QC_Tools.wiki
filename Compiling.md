@@ -7,10 +7,10 @@ Simply cd into the home directory and type make.
     cd QC_TOOLS
     make
 
-This should generate an executable called run. To understand how to run the code simply type:
+This should generate an executable called calc_J. To understand how to run the code simply type:
 
-    ./run -h
+    ./calc_J -h
 
 or if you are on a windows machine:
 
-    ./run.exe -h 
+    ./calc_J.exe -h 
