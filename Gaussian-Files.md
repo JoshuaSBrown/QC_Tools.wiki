@@ -18,12 +18,15 @@ Both monomer 1 and 2 calculations should remain in the same positions as they ap
 
 After the run you should have generated the correct output files. 
 
+#### Note
+
+In previous versions of `calc_J` it was necessary to ensure the atom labels in the gaussian input files (.gjf) files appeared in the same order as they did in the dimer input files (.gjf). This is no longer necessary if the Gaussian calculations are run with the `pop=full` keyword. This allows outputs the arrangement of the basis functions in the .log files. `calc_J` is then able to automatically line up the appropriate basis functions with the appropriate atoms. 
+
 ## Gaussian output files
 
 ### Fort.7 
 
-The fort.7 file contains the coefficients for each molecular orbital. 
-
+The fort.7 file contains the coefficients for each molecular orbital. To run with `calc_J` the fort.7 file must be relabeled with a (.pun) extension. 
 ### .log 
 
 The .log file should contain information related to the overlap matrix which is needed to calculate the transfer integral.
