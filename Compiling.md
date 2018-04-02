@@ -10,7 +10,7 @@ Simply cd into the home directory and type make.
     cd QC_TOOLS
     cmake ../
     make
-    make install
+    sudo make install
 
 This should generate an executable called calc_J. To understand how to run the code simply type:
 
