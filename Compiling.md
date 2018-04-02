@@ -1,16 +1,17 @@
 ## Compiling
 
-The code is simple enough to compile after downloading all you really need is the g++ compiler. I have tested it on windows using cygwin and on linux operating systems. 
+The code is simple enough to compile after downloading all you really need is the g++ compiler. I have tested it on linux operating systems. 
+
+### Note
+The build process has been updated to use cmake you will need to have version 2.8 or higher to compile
 
 Simply cd into the home directory and type make. 
 
     cd QC_TOOLS
+    cmake ../
     make
+    make install
 
 This should generate an executable called calc_J. To understand how to run the code simply type:
 
-    ./calc_J -h
-
-or if you are on a windows machine:
-
-    ./calc_J.exe -h 
+    calc_J -h
