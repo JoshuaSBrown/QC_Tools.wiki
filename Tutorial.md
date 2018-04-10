@@ -10,7 +10,7 @@ I have relabeled these files in the example as follows
  * MonomerB 0_2.pun
  * Dimer_AB 0_pair.pun
 
-On top of the pun files at you also need the log files which have been labeled as follows:
+On top of the pun files you also need the log files which have been labeled as follows:
  * MonomerA ref.log
  * MonomerB 0_2.log
  * Dimer_AB 0_pair.log
