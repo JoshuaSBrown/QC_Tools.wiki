@@ -66,7 +66,9 @@ J_eff -0.00190564 eV
 
 ## Final note on Spin
 
-If you are dealing with restricted orbitals, then you will not need to worry about spin however the if you are running unrestricted calculations you will have to make sure you know which spin values to use, either Alpha or Beta. The Gaussian program places Alpha spins higher in energy then Beta spins. So to calculate the HOMO value you would want to use Alpha spins for both monomer 1 and monomer 2 HOMO levels. For the LUMO the scenario is reversed, you would want to use the Beta spin for both monomers. 
+If you are dealing with restricted orbitals, then you will not need to worry about spin as only Alpha spin values will be output (which in restricted shells represents the orbitals of both spin up and down charges), by default calc_J will use the Alpha values. 
+
+However, if you are running unrestricted calculations you will have to make sure you know which spin values to use, either Alpha or Beta. The Gaussian program places Alpha spins higher in energy then Beta spins. So to calculate the HOMO value you would want to use Alpha spins for both monomer 1 and monomer 2 HOMO levels. For the LUMO the scenario is reversed, you would want to use the Beta spin for both monomers. 
 
 ## WARNING
 
