@@ -1,7 +1,7 @@
 ## Getting Started
 This tutorial details the steps needed to calculate the transfer integral from a Gaussian calculation. This tutorial assumes you have successfully installed 'calc_J'
 
-To run a calculation the executable named 'calc_J' must be invoked. At a minimum you need to specify where the fort.7 files from three separate calculations have been run:
+To run a calculation, the executable named 'calc_J' must be invoked. At a minimum, you need to specify where the fort.7 files from three separate calculations have been run:
  * MonomerA Fort.7
  * MonomerB Fort.7
  * Dimer_AB Fort.7
@@ -34,9 +34,9 @@ To run with an arbitrary set of files simply change the respective paths.
 
     calc_J -p_1 PATH_MonA/MonA.pun -p_2 PATH_MonB/MonB.pun -p_P PATH_DimAB/DimerAB.pun -l_P PATH_DimABLog/DimerAB.log
 
-For a list of the correct values for the HOMO values of ethylene you can look in /GAUSSIANFILES/QC_TOOLS.dat. These show the transfer integrals values for the two ethylene molecules at different angles for the HOMO. These can be compared with the results produced by E. Valeeve et al in the /GAUSSIANFILES/angle_DeltaHOMO_2J_OrthogDeltaE.dat file.
+For a list of the correct values for the HOMO values of ethylene you can look in /GAUSSIANFILES/QC_TOOLS.dat. This file contains the transfer integral values of the HOMO of two ethylene molecules at different angles. These can be compared with the results produced by E. Valeeve et al in the /GAUSSIANFILES/angle_DeltaHOMO_2J_OrthogDeltaE.dat file.
 
-Notice that when the angle is 0 and the molecules are symmetrically oriented with respect to each other the transfer integral can also be accurately calculated by looking in the pair.log files (Dimer of two ethylene molecules). If one takes the energies of the HOMO and HOMO-1 and divides by 2 it will yield the same value for the transfer integral as the code. This method does not however work if the molecules are not identical and symmetrically oriented with respect to each other. 
+Notice, when the angle is 0 and the molecules are symmetrically oriented with respect to each other the transfer integral can also be accurately calculated by looking in the pair.log files (Dimer of two ethylene molecules). If one takes the energies of the HOMO and HOMO-1 and divides by 2 it will yield the same value for the transfer integral as the code. This method is more commonly known as the 'dimer splitting method' and is based on Koopman's theorem. This method does not however work if the molecules are not identical and symmetrically oriented with respect to each other. 
 
 ## Calculating the LUMO and other molecular orbital types
 
@@ -49,7 +49,7 @@ This yields:
 
 J_eff -8.67354e-12 eV
 
-Note that both the monomer 1 and monomer 2 orbital types must be specified, otherwise the unspecified one will by default be the HOMO. 
+Note, both the monomer 1 and monomer 2 orbital types must be specified, otherwise the unspecified one will by default be the HOMO. 
 
 To calculate the transfer integral between HOMO monomer 1 and LUMO monomer 2:
 
@@ -69,7 +69,7 @@ J_eff -0.00190564 eV
 
 If you are dealing with restricted orbitals, then you will not need to worry about spin as only Alpha spin values will be output (which in restricted shells represents the orbitals of both spin up and down charges), by default calc_J will use the Alpha values. 
 
-However, if you are running unrestricted calculations you will have to make sure you know which spin values to use, either Alpha or Beta. The Gaussian program places Alpha spins higher in energy then Beta spins. So to calculate the HOMO value you would want to use Alpha spins for both monomer 1 and monomer 2 HOMO levels. For the LUMO the scenario is reversed, you would want to use the Beta spin for both monomers. 
+However, if you are running unrestricted calculations you must make sure you know which spin values to use, either Alpha or Beta. The Gaussian program places Alpha spins higher in energy then Beta spins. So to calculate the HOMO value you would want to use Alpha spins for both monomer 1 and monomer 2 HOMO levels. For the LUMO the scenario is reversed, you would want to use the Beta spin for both monomers. 
 
 ## WARNING
 
