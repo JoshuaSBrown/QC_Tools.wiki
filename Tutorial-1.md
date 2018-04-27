@@ -1,3 +1,5 @@
+## Getting Started
+This tutorial details the steps needed to calculate the transfer integral from a Gaussian calculation. This tutorial assumes you have successfully installed 'calc_J'
 
 To run a calculation the executable named 'calc_J' must be invoked. At a minimum you need to specify where the fort.7 files from three separate calculations have been run:
  * MonomerA Fort.7
