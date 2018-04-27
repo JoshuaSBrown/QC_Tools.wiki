@@ -1,4 +1,3 @@
-## Tutorial 1
 
 To run a calculation the executable named 'calc_J' must be invoked. At a minimum you need to specify where the fort.7 files from three separate calculations have been run:
  * MonomerA Fort.7
