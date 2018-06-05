@@ -1,6 +1,8 @@
 ## Addressing Counter poise error
-The counterpoise error occurs as a result of using a different number of basis sets for the monomers and the dimers. Typically, this is not a large error especially if the monomers are separated by distances greater than 4 Angstroms. Regardless, if you are concerned about this error it can be addressed with calc_J. 
+### What is the counterpoise error
+The counterpoise error occurs as a result of using a different number of basis functions for the monomers and the dimer. Generally, a calculation will be more accurate if more basis functions are present. Thus, in and ideal situation you would use the same number and type of basis functions for your dimer calculation as you do for your monomers. Typically, this is not a large error especially if the monomers are separated by distances greater than 4 Angstroms. Even at distances less than 4 Angstroms the counter poise error remains small. Regardless, if you are concerned about this error it can be addressed with calc_J. 
 
+### Setup
 Similar to Tutorial 1, you will need 3 input files for monomer 1, monomer 2 and the dimer. As an example I have included some sample input files with the ethylene system used previously in Tutorial 1. They can be found in: GAUSSIANFILES/CounterPoise/
 
 ref.gjf
