@@ -2,19 +2,28 @@
 This tutorial details the steps needed to calculate the transfer integral from a Gaussian calculation. This tutorial assumes you have successfully installed 'calc_J'
 
 To run a calculation, the executable named 'calc_J' must be invoked. At a minimum, you need to specify where the fort.7 files from three separate calculations have been run:
- * MonomerA Fort.7
- * MonomerB Fort.7
- * Dimer_AB Fort.7
+
+| Molecule | File   |
+| -------- | ------ |
+| MonomerA | Fort.7 |
+| MonomerB | Fort.7 |
+| Dimer_AB | Fort.7 |
 
 I have relabeled these files in the example as follows
- * MonomerA ref.pun
- * MonomerB 0_2.pun
- * Dimer_AB 0_pair.pun
+
+| Molecule | File       |
+| -------- | ---------- |
+| MonomerA | ref.pun    |
+| MonomerB | 0_2.pun    |
+| Dimer_AB | 0_pair.pun |
 
 On top of the pun files you also need the log files which have been labeled as follows:
- * MonomerA ref.log
- * MonomerB 0_2.log
- * Dimer_AB 0_pair.log
+
+| Molecule | File       |
+| -------- | ---------- |
+| MonomerA | ref.log    |
+| MonomerB | 0_2.log    |
+| Dimer_AB | 0_pair.log |
 
 To Calculate the transfer integral from the QC_Tools, if the .log and .pun files are located in the same folder you only have to give the path of the .pun files and the .log files will automatically be found:
 
