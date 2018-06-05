@@ -31,4 +31,10 @@ After running the simulation you should end up with 3 log files and 3 fort.7 fil
 ### Calculating the Transfer Integral with Counter Poise Correction
 Similar to tutorial 1 the same commands can be run all you need to do to calculate the counterpoise correction is append the `-cp` flag to the command, this will let calc_J know to use the extra basis functions output from the Gaussian run. 
 
-  
+Below, I have demonstrated what such a command might look like for the example system provided with calc_J.  
+
+    calc_J -cp -p_1 CounterPoise/Dist_1Ang/ref.pun -p_2 CounterPoise/Dist_1Ang/1_B.pun -p_P CounterPoise/Dist_1Ang/1_pair.pun 
+
+This calculation was run with two ethylene molecules at a distance of 1 Angstrom to demonstrate how the transfer integral is affected at small distances. The output yields a transfer integral of value: 4.50589 eV
+
+Let us compare this with the case that I did not use ghost atoms (files not provided). The value of the transfer integral would then be  4.53803 eV. A total error of about ~ 0.7 % which is negligible in most cases. 
