@@ -1,2 +1,2 @@
 ## Addressing Counter poise error
-The counterpoise error occurs as a result of using a different number of basis sets for the monomers and the dimers. Typically, this is not a large error if the monomers are separated by greater than 4 Angstroms however, at distances less than this the error can become quite large. In this tutorial I will show you the steps you can take to address this error. 
+The counterpoise error occurs as a result of using a different number of basis sets for the monomers and the dimers. Typically, this is not a large error especially if the monomers are separated by distances greater than 4 Angstroms. Regardless, if you are concerned about this error it can be addressed. 
