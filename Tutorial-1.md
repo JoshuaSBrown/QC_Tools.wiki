@@ -73,7 +73,7 @@ However, if you are running unrestricted calculations you must make sure you kno
 
 ## WARNING
 
-You must pay attention to the positions of the atoms in the dimer. The atom positions cannot change for the dimer and monomer calculations. This is because the program is not smart enough to associate which atoms with their orbitals. 
+You must pay attention to the positions of the atoms in the dimer. The atom positions cannot change for the dimer and monomer calculations. This is because the program is not smart enough to associate which orbitals belong to which atoms. 
 
 ![Image of dimer of two ethane molecules](https://github.com/JoshuaSBrown/QC_Tools/blob/master/GAUSSIANFILES/40/40.jpg)
 
