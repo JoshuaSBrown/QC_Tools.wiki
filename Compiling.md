@@ -18,7 +18,7 @@ This should generate an executable called calc_J. To understand how to run the c
 Or take a look at the tutorials. 
 
 ### Note
-The build process has been updated to use cmake you will need to have version 2.8 or higher to compile
+The build process has been updated to use cmake, you will need to have version 2.8 or higher to compile.
 
 # CMake Flags
 Additional flags can be passed to cmake for additional customization if needed for instance instead of calling cmake alone as shown above `cmake ../` one can insert flags like so:
