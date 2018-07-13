@@ -52,17 +52,17 @@ Notice, when the angle is 0 and the molecules are symmetrically oriented with re
 Additional functionality has been added to access the transfer integrals of the LUMO and other orbitals. To calculate the transfer integral of the LUMO one would use a command similar to the following. 
 
 
-    calc_J -p_1 GAUSSIANFILES/0/ref.pun -orb_ty_1 LUMO -p_2 GAUSSIANFILES/0/0_2.pun -p_P GAUSSIANFILES/0/0_pair.pun -orb_ty_2 LUMO -p_P GAUSSIANFILES/0/0_pair.pun
+    calc_J -p_1 GAUSSIANFILES/0/ref.pun -orb_ty_1 LUMO -p_2 GAUSSIANFILES/0/0_2.pun -orb_ty_2 LUMO -p_P GAUSSIANFILES/0/0_pair.pun 
 
 This yields: 
 
-J_eff -8.67354e-12 eV
+J_eff 0.142718 eV
 
 Note, both the monomer 1 and monomer 2 orbital types must be specified, otherwise the unspecified one will by default be the HOMO. 
 
 To calculate the transfer integral between HOMO monomer 1 and LUMO monomer 2:
 
-    calc_J -p_1 GAUSSIANFILES/10/ref.pun -orb_ty_1 LUMO -p_2 GAUSSIANFILES/10/0_2.pun -p_P GAUSSIANFILES/10/10_pair.pun -orb_ty_2 LUMO -p_P GAUSSIANFILES/10/10_pair.pun
+    calc_J -p_1 GAUSSIANFILES/10/ref.pun -orb_ty_1 HOMO -p_2 GAUSSIANFILES/10/10_2.pun -orb_ty_2 LUMO -p_P GAUSSIANFILES/10/10_pair.pun 
 
 Giving:
 
