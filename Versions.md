@@ -9,6 +9,7 @@ Released 4/26/2018
 Released 7/14/2018
 
  * Added citation flag, so users know how to cite the software
+ * There was a bug that was preventing calc_J from reading the output of Gaussian .log files when the `#p` was used in the command line options. In this version this problem was addressed.
 
 # Version 1.4
 
