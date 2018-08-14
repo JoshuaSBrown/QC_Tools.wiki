@@ -1,4 +1,4 @@
-# QC_Tools/CATNIP
+# 1. QC_Tools/CATNIP
 
 ## Motivation
 
