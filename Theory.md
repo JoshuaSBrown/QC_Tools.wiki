@@ -18,7 +18,7 @@ It would be helpful at this point to explain what the energy splitting dimer met
 
 2. _the two molecules are spatially symmetric_
 
-Now if we remember that when we bring two molecules together the Pauli exclusion principle states that they cannot have the same energy and hence they will split. Take the simple case of two hydrogen atoms that approach one another, at a distance they will each have a single HOMO. As the atoms approach the HOMO will split into the HOMO and HOMO-1 of the dimer.
+Now if we remember that when we bring two molecules together the Pauli exclusion principle states that they cannot have the same energy and hence they will split. Take the simple case of two Helium atoms that approach one another, at a distance they will each have a single HOMO. As the atoms approach the HOMO will split into the HOMO and HOMO-1 of the dimer.
 
 ![](https://github.com/JoshuaSBrown/QC_Tools/blob/figures/HeliumBonding.png)
 
