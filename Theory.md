@@ -12,6 +12,8 @@ There are different methods for calculating the charge transfer integrals that m
 
 The calculation for the DIPRO method, from my understanding was first clearly articulated by E. Valeev in 2006 [2]. It was developed to help address the failure of the energy splitting in dimer method to account for polarization effects. 
 
+## Energy Splitting in Dimer Method
+
 It would be helpful at this point to explain what the energy splitting dimer method does. It makes a few important assumptions:
 
 1. _the two molecules are chemically symmetric_
