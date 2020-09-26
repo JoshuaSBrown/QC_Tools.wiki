@@ -1,3 +1,4 @@
+
 **WARNING**
 
 **This is a work in progress**
@@ -7,6 +8,15 @@
 **1. In this section I hope to clarify what and how the transfer integral is calculated. Be aware that I am presenting my understanding, I will try my best to be accurate, but the reader is always advised to refer to peer-reviewed literature. 2. If you notice inconsistencies in your understanding and the theory presented here please contact me so that it can be corrected or the documentation can be made clearer.**
 
 # Introduction
+
+The charge transfer integral is written mathematically as:
+
+<p align=center> 
+J= &#10092; &Psi; <sub>A</sub> &#124; &#292; &#124; &Psi; <sub>B</sub> &#10093;
+</p>
+
+Here, &Psi;<sub>A</sub> and &Psi;<sub>B</sub> represent the wavefunctions of two different quantum states which are orthonormal and &Hcirc; represents the Hamiltonian operator. J represents the electronic coupling between states A and B. The larger the coupling the larger the probability that a charge in state A will move to state B and vice versa.
+
 
 There are different methods for calculating the charge transfer integrals that make use of various approximations, these include the energy splitting in dimer method among others [1].
 
@@ -36,5 +46,3 @@ Say you have two molecules that are not chemically and spatially symmetric, the 
 
 1.	J. Kirkpatrick, “An approximate method for calculating transfer integrals based on the ZINDO Hamiltonian,” Int. J. Quantum Chem., vol. 108, no. 1, pp. 51–56, 2008.
 2.	E. F. Valeev, V. Coropceanu, D. a da Silva Filho, S. Salman, and J.-L. Brédas, “Effect of electronic polarization on charge-transport parameters in molecular organic semiconductors.,” J. Am. Chem. Soc., vol. 128, no. 30, pp. 9882–6, Aug. 2006.
-
-
